@@ -3,6 +3,10 @@
 A demo web app for managing a maintenance workshop and its spare-parts warehouse. The interface is in Hebrew (RTL).
 It was built as a learning project and is **not** a production system.
 
+![Warehouse screen: pick a worker, search for an item, see stock levels and low-stock alerts](docs/screenshot.png)
+
+On the first run the app creates a local database with sample workers, machines and inventory items, so you can try it right away.
+
 ## Features
 
 **Warehouse and inventory**
@@ -43,5 +47,3 @@ Optional environment variables:
 - This is a demo: the default admin password is public, and there is no real user authentication.
   Do not deploy it with real data as is.
 - The `feldman-warehouse/` subfolder is an older copy of the app, kept for history.
-- The root also contains a few unrelated small single-file HTML pages (games and a robotics exam practice page).
-  Each opens by double-clicking it.
